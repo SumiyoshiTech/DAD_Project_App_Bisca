@@ -4,7 +4,7 @@
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/Ciborg085/Projeto_DAD_2025
+git clone https://github.com/SumiyoshiTech/DAD_Project_App_Bisca
 cd Projeto_DAD_2025
 ```
 
