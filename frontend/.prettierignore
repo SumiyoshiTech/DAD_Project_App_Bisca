@@ -1,0 +1,12 @@
+node_modules/
+
+dist/
+build/
+coverage/
+
+resources/public/
+
+package-lock.json
+
+src/components/ui/
+src/lib/
